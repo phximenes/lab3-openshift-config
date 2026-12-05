@@ -4,5 +4,7 @@ resources:
   - ../../base
 images:
   - name: agenda-app
-    newName: <REGISTRY>/<usuario>/agenda
-    newTag: v1
+    newName: image-registry.openshift-image-registry.svc:5000/lucasladeira-dev/agenda
+    newTag: v2
+
+
